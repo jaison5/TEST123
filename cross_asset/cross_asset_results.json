@@ -1,0 +1,271 @@
+{
+ "checks": {
+  "plan_sha": "8bfcd7d52090c80c3f06d0b8d75be8b9f0a4f0b084d24e00033f9781570f75fc",
+  "series_sha": "08282e64affecc6b4fa85e7df7deb0fb6f468c6c09e7332860e55f0a79b5dd81",
+  "paper_markets": {
+   "SP": {
+    "events": 33,
+    "calm": 23,
+    "events_identical": true,
+    "max_abs_T_diff": 0.0
+   },
+   "NDX": {
+    "events": 45,
+    "calm": 11,
+    "events_identical": true,
+    "max_abs_T_diff": 0.0
+   },
+   "TAIEX": {
+    "events": 46,
+    "calm": 19,
+    "events_identical": true,
+    "max_abs_T_diff": 0.0
+   },
+   "QQQ": {
+    "events": 31,
+    "calm": 14,
+    "events_identical": true,
+    "max_abs_T_diff": 0.0
+   }
+  },
+  "flip_identity": true
+ },
+ "confirm": {
+  "n_calm_clusters": 87,
+  "n_hot_clusters": 108,
+  "Tt_calm_mean": -0.12350421923540587,
+  "Tt_hot_mean": -0.07465545928158025,
+  "calm_neg": 68,
+  "rho_calm_median": 0.7072377148982191,
+  "rho_hot_median": 0.9906601419058053,
+  "T_calm_mean_pp": -0.6396946495581529,
+  "p_H1": 5.8830865347622385e-18,
+  "p_H2": 6.175815945075012e-08,
+  "p_H4": 0.012629619117561096,
+  "S": -0.12350421923540587,
+  "p_H3": 0.10944527736131934,
+  "null_S_median": -0.09898564596468179,
+  "null_S_p5": -0.13293428132129292,
+  "null_calm_clusters_median": 86.0,
+  "p_H1_holm": 2.3532346139048954e-17,
+  "p_H2_holm": 1.8527447835225036e-07,
+  "p_H3_holm": 0.10944527736131934,
+  "p_H4_holm": 0.025259238235122192
+ },
+ "verdict": {
+  "H1": "pass",
+  "H2": "pass",
+  "H3": "fail",
+  "H4": "pass"
+ },
+ "wording": "有落後，但無法和選樣效果區分",
+ "per_asset": {
+  "LT": {
+   "events": 122,
+   "calm_events": 43,
+   "excluded": 0,
+   "calm_included": 43,
+   "calm_clusters": 39,
+   "calm_clusters_neg": 31,
+   "T_calm_mean_pp": -0.6572739846947695,
+   "T_hot_mean_pp": -0.2477001760339924,
+   "calm_events_neg": 35,
+   "rho_calm_median": 0.7183362498661853,
+   "rho_hot_median": 1.0264932335416304,
+   "days_to_target_calm_median": 12.5,
+   "first_peak_possible": "1967-01-03",
+   "full": {
+    "start": "1967-01-05",
+    "end": "2026-10-23",
+    "mean_w": 0.8899340889362305,
+    "sharpe_vtx": 0.1507854523349444,
+    "sharpe_fixed": 0.1674248528547804,
+    "sharpe_bh": 0.16742485285478037,
+    "share_days_calm": 0.1545514950166113,
+    "share_days_hot": 0.21754152823920267,
+    "timing_calm_pp": -20.559771619920564,
+    "timing_hot_pp": 9.982092754150095,
+    "timing_other_pp": -6.208127794167872,
+    "timing_total_pp": -16.785806659938352
+   },
+   "p_sign": 0.00014703843771712855,
+   "p_sign_holm": 0.0005881537508685142
+  },
+  "IT": {
+   "events": 117,
+   "calm_events": 39,
+   "excluded": 0,
+   "calm_included": 39,
+   "calm_clusters": 35,
+   "calm_clusters_neg": 24,
+   "T_calm_mean_pp": -0.3973875911309943,
+   "T_hot_mean_pp": -0.22041832252976232,
+   "calm_events_neg": 26,
+   "rho_calm_median": 0.6717638439680677,
+   "rho_hot_median": 1.051646779232592,
+   "days_to_target_calm_median": 9.0,
+   "first_peak_possible": "1967-01-03",
+   "full": {
+    "start": "1967-01-05",
+    "end": "2026-10-23",
+    "mean_w": 0.9007325054127286,
+    "sharpe_vtx": 0.22260465235175708,
+    "sharpe_fixed": 0.22569492403128671,
+    "sharpe_bh": 0.22569492403128666,
+    "share_days_calm": 0.14013289036544851,
+    "share_days_hot": 0.1977408637873754,
+    "timing_calm_pp": -10.657249033669808,
+    "timing_hot_pp": 4.520246910719685,
+    "timing_other_pp": -1.691757594687762,
+    "timing_total_pp": -7.828759717637884
+   },
+   "p_sign": 0.020479795755818493,
+   "p_sign_holm": 0.040959591511636986
+  },
+  "GOLD": {
+   "events": 59,
+   "calm_events": 19,
+   "excluded": 1,
+   "calm_included": 19,
+   "calm_clusters": 19,
+   "calm_clusters_neg": 13,
+   "T_calm_mean_pp": -0.8449717102745822,
+   "T_hot_mean_pp": 0.09744637159314276,
+   "calm_events_neg": 13,
+   "rho_calm_median": 0.6139086157686467,
+   "rho_hot_median": 1.036653655050592,
+   "days_to_target_calm_median": 8.5,
+   "first_peak_possible": "1973-08-07",
+   "full": {
+    "start": "1973-08-09",
+    "end": "2026-10-23",
+    "mean_w": 0.9103416272377678,
+    "sharpe_vtx": 0.19721442245515525,
+    "sharpe_fixed": 0.2095098536462862,
+    "sharpe_bh": 0.2095098536462861,
+    "share_days_calm": 0.08630654234414734,
+    "share_days_hot": 0.15365646913770517,
+    "timing_calm_pp": -13.721240323849429,
+    "timing_hot_pp": 50.00535680367568,
+    "timing_other_pp": -67.78967458949208,
+    "timing_total_pp": -31.505558109665827
+   },
+   "p_sign": 0.08353424072265625,
+   "p_sign_holm": 0.08353424072265625
+  },
+  "CMD": {
+   "events": 40,
+   "calm_events": 21,
+   "excluded": 0,
+   "calm_included": 21,
+   "calm_clusters": 19,
+   "calm_clusters_neg": 16,
+   "T_calm_mean_pp": -0.8518861445832334,
+   "T_hot_mean_pp": -1.796019045213643,
+   "calm_events_neg": 17,
+   "rho_calm_median": 0.6984760036374672,
+   "rho_hot_median": 0.8436333825304272,
+   "days_to_target_calm_median": 10.0,
+   "first_peak_possible": "1989-12-27",
+   "full": {
+    "start": "1989-12-29",
+    "end": "2026-10-23",
+    "mean_w": 0.9431161013734908,
+    "sharpe_vtx": 0.3100965091719555,
+    "sharpe_fixed": 0.2948950451220135,
+    "sharpe_bh": 0.2948950451220134,
+    "share_days_calm": 0.12165660051768766,
+    "share_days_hot": 0.08175150992234685,
+    "timing_calm_pp": 2.923675343364682,
+    "timing_hot_pp": 28.181631196322282,
+    "timing_other_pp": -37.1783060830077,
+    "timing_total_pp": -6.0729995433207336
+   },
+   "p_sign": 0.0022125244140625,
+   "p_sign_holm": 0.0066375732421875
+  }
+ },
+ "eq_report_only": {
+  "n_calm_clusters": 37,
+  "n_hot_clusters": 42,
+  "Tt_calm_mean": -0.1944811535071264,
+  "Tt_hot_mean": -0.12160874726284854,
+  "calm_neg": 29,
+  "rho_calm_median": 0.6590075301390104,
+  "rho_hot_median": 0.9468304745636704,
+  "T_calm_mean_pp": -1.3878317413436874,
+  "p_H1": 7.530697425853335e-06,
+  "p_H2": 0.0003764485300052911,
+  "p_H4": 0.1546089303446851,
+  "p_H3": 0.01999000499750125,
+  "null_S_median": -0.08296975571569326,
+  "full": {
+   "start": "1967-01-05",
+   "end": "2026-10-23",
+   "mean_w": 0.9182772690303413,
+   "sharpe_vtx": 0.474651085133262,
+   "sharpe_fixed": 0.42326720603375007,
+   "sharpe_bh": 0.42326720603374995,
+   "share_days_calm": 0.14624584717607975,
+   "share_days_hot": 0.1254485049833887,
+   "timing_calm_pp": -36.71072995114998,
+   "timing_hot_pp": 27.65969585220055,
+   "timing_other_pp": -4.4782027916464715,
+   "timing_total_pp": -13.529236890595907
+  }
+ },
+ "robustness": {
+  "dd 0.375": {
+   "n_calm_clusters": 155,
+   "Tt_mean": -0.07583120961448828,
+   "share_neg": 0.6838709677419355
+  },
+  "dd 0.75": {
+   "n_calm_clusters": 18,
+   "Tt_mean": -0.41812212393504916,
+   "share_neg": 0.9444444444444444
+  },
+  "within 10 rows": {
+   "n_calm_clusters": 38,
+   "Tt_mean": -0.23669472985806583,
+   "share_neg": 0.8421052631578947
+  },
+  "target 0.8": {
+   "n_calm_clusters": 49,
+   "Tt_mean": -0.19772709232019858,
+   "share_neg": 0.9183673469387755
+  },
+  "target 1.25": {
+   "n_calm_clusters": 117,
+   "Tt_mean": -0.09110997455026569,
+   "share_neg": 0.6239316239316239
+  },
+  "lag 1 day": {
+   "n_calm_clusters": 87,
+   "Tt_mean": -0.12519389551962504,
+   "share_neg": 0.7931034482758621
+  },
+  "cost x2": {
+   "n_calm_clusters": 87,
+   "Tt_mean": -0.13212832977309477,
+   "share_neg": 0.8160919540229885
+  }
+ },
+ "subsets": {
+  "bonds (LT+IT)": {
+   "n_calm_clusters": 54,
+   "Tt_mean": -0.14997924399259535,
+   "share_neg": 0.7592592592592593
+  },
+  "gold": {
+   "n_calm_clusters": 19,
+   "Tt_mean": -0.09249265570592527,
+   "share_neg": 0.6842105263157895
+  },
+  "oil (CMD)": {
+   "n_calm_clusters": 19,
+   "Tt_mean": -0.058554177603035655,
+   "share_neg": 0.8421052631578947
+  }
+ }
+}
