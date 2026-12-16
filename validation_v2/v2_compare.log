@@ -1,0 +1,13 @@
+v2_compare 2026-12-16 19:56:41 plan c1532781476b | sklearn 1.5.2 statsmodels 0.14.4
+Nikkei events from 1950 (expect 110, 62): (110, 62)
+classifiers (walk-forward; trained on the four original markets only)...
+Hamilton (walk-forward; each market on its own past)...
+  Nikkei Hamilton yearly fits ok: 53 of 53
+reproduction vs ml_state_full.csv: max abs diff 1.11e-16
+MSV-VT reproduction: {'stored_sharpe5': 0.7149250899826314, 'reproduced_sharpe5': 0.7149250899826314, 'ok': True}
+  SP: period 1974-01-01..2007-12-31, 28 events (18 calm)
+  NDX: period 1986-01-02..2007-12-31, 45 events (11 calm)
+  TAIEX: period 2000-01-03..2026-10-22, 46 events (19 calm)
+  QQQ: period 2008-01-02..2026-10-23, 30 events (13 calm)
+  NIK: period 1974-01-01..2026-12-15, 81 events (44 calm)
+Nikkei verdict: {"S": {"passed": false, "C1": true, "C2": true, "C3": false, "C4": true, "C5": false, "C6": true, "dsr": 0.022496145377696647, "dsr_p05": -0.04323849757937274}, "R": {"passed": false, "C1": true, "C2": true, "C3": false, "C4": true, "C5": false, "C6": true, "dsr": -0.042739840717007434, "dsr_p05": -0.1129554945342369}, "L": {"passed": false, "C1": true, "C2": true, "C3": true, "C4": true, "C5": false, "C6": true, "dsr": 0.06002882826682531, "dsr_p05": -0.0019193413104816068}, "G": {"passed": false, "C1": true, "C2": true, "C3": false, "C4": true, "C5": true, "C6": true, "dsr": -0.016561920337399852, "dsr_p05": -0.08089977123181835}}

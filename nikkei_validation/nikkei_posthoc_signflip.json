@@ -1,0 +1,21 @@
+{
+ "status": "POST HOC",
+ "check": {
+  "obs_mean_pp": -2.1904085400961897,
+  "stageB_mean_pp": -2.19040854009619,
+  "n": 62,
+  "stageB_n": 62
+ },
+ "B": 2000,
+ "seed": 20261217,
+ "null_mean_pp": -1.0400925558826057,
+ "null_p05_p95": [
+  -1.558776544769719,
+  -0.5498659228700944
+ ],
+ "null_events_median": 41.0,
+ "beyond_selection_pp": -1.150315984213584,
+ "share_of_loss_from_selection": 0.47483952734996693,
+ "p_one_sided": 0.001999000499750125,
+ "seconds": 2.1562461853027344
+}
