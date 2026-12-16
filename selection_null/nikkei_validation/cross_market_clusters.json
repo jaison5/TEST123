@@ -1,0 +1,54 @@
+{
+ "status": "POST HOC",
+ "gap_calendar_days": 30,
+ "events": 67,
+ "events_trail": 62,
+ "event_mean_pp": -2.418660185982669,
+ "clusters": 52,
+ "clusters_multi_market": 12,
+ "clusters_trail": 48,
+ "cluster_mean_pp": -2.2064725411872717,
+ "p_sign": 6.532641094736391e-11,
+ "p_wilcoxon": 8.155050215481112e-10,
+ "largest_clusters": [
+  {
+   "start": "1987-10-05",
+   "markets": [
+    "NDX",
+    "SP"
+   ],
+   "n": 2
+  },
+  {
+   "start": "1990-01-02",
+   "markets": [
+    "NDX",
+    "SP"
+   ],
+   "n": 2
+  },
+  {
+   "start": "1990-07-16",
+   "markets": [
+    "NDX",
+    "SP"
+   ],
+   "n": 2
+  },
+  {
+   "start": "1997-10-07",
+   "markets": [
+    "NDX",
+    "SP"
+   ],
+   "n": 2
+  },
+  {
+   "start": "1998-07-17",
+   "markets": [
+    "SP"
+   ],
+   "n": 2
+  }
+ ]
+}

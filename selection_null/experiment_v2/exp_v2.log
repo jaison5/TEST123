@@ -1,0 +1,70 @@
+Experiment v2 stage A  2026-12-16 15:14:24  plan sha 27487ff6287e
+== K1, K2 (synthetic data only)
+  [K1] start  0: loglik -979.203 converged True nit 467 (10s)
+  [K1] start  1: loglik -979.210 converged True nit 101 (2s)
+  [K1] start  2: loglik -979.204 converged True nit 474 (10s)
+  [K1] start  3: loglik -980.568 converged True nit 121 (3s)
+  [K1] start  4: loglik -979.205 converged True nit 763 (16s)
+  [K1] start  5: loglik -979.645 converged True nit 148 (3s)
+  [K1] start  6: loglik -979.208 converged True nit 310 (7s)
+  [K1] start  7: loglik -979.762 converged True nit 97 (2s)
+  [K1] start  8: loglik -979.204 converged True nit 414 (9s)
+  [K1] start  9: loglik -979.223 converged True nit 370 (8s)
+  [K1] start 10: loglik -979.201 converged True nit 488 (10s)
+  [K1] start 11: loglik -979.300 converged True nit 121 (3s)
+K1 estimates: {'muL': 0.0245, 'muH': -0.1079, 'sL': 1.0184, 'sH': 2.4373, 'pLL': 0.9935, 'pHH': 0.9801, 'nu': 8.0904, 'cL': -0.0387, 'cH': -0.0206, 'phi': 0.9784, 'beta': -0.0497, 'wL': 0.05, 'wH': 0.0821}
+K1 rel err: {'sL': 0.018, 'sH': 0.025, 'wL': 0.0, 'wH': 0.026} abs err: {'pLL': 0.0015, 'pHH': 0.0049} -> ok
+K2 max |MSV(no-info VIX) - MS-R| = 1.22e-15; |MS-R - regime_sim.msvt_target| = 8.88e-16 -> ok
+== fit on Nasdaq-100 1990-2007 with VIX
+train window 1990-01-02..2007-12-31 days 4538; VIX missing 0; returns missing 0
+  [train] start  0: loglik -994.774 converged True nit 714 (15s)
+  [train] start  1: loglik -996.333 converged True nit 374 (8s)
+  [train] start  2: loglik -994.778 converged True nit 663 (14s)
+  [train] start  3: loglik -994.804 converged True nit 338 (7s)
+  [train] start  4: loglik -996.143 converged True nit 376 (8s)
+  [train] start  5: loglik -995.533 converged True nit 234 (5s)
+  [train] start  6: loglik -994.774 converged True nit 710 (15s)
+  [train] start  7: loglik -995.115 converged True nit 223 (5s)
+  [train] start  8: loglik -995.209 converged True nit 238 (5s)
+  [train] start  9: loglik -996.602 converged True nit 218 (5s)
+  [train] start 10: loglik -994.883 converged True nit 314 (7s)
+  [train] start 11: loglik -994.775 converged True nit 629 (13s)
+train params: {'muL': 0.001395, 'muH': -0.001421, 'sL': 0.011445, 'sH': 0.027205, 'pLL': 0.966419, 'pHH': 0.935346, 'nu': 10.309577, 'cL': -0.03283, 'cH': -0.023048, 'phi': 0.982254, 'beta': -0.018198, 'wL': 0.036627, 'wH': 0.063132} | loglik -994.774 | converged 12 /12 | spread 1.8287
+derived: {'lam': 0.90177, 'piH': 0.34184, 'sL_ann': 0.18168, 'sH_ann': 0.43186, 'qstar': 0.04554, 'qc': 0.05083, 'qss': -0.01602, 'o_f': 0.03475, 'kstar': 0.91087, 'dur_L': 29.77877, 'dur_H': 15.467, 'vix_mean_L': -1.99304, 'vix_mean_H': -1.15304}
+gate sigma_L < tau < sigma_H: True
+== 4,000 simulated years (200 x 5,040 days after 300 burn-in)
+J1 Brier MSV 0.13192 vs MS-R 0.14640 -> ok
+J2 D_R formula 0.8134 MC 0.8123 (se 0.0029); D_V formula 0.4767 MC 0.4770 (se 0.0025) -> ok
+J3 switches 795: MSV median 1.0 vs d* 3; MS-R median 1.0 vs d* 3; VT20 median 4.0 -> ok
+   delay quantiles (10/25/50/75/90): {'MSV': [1.0, 1.0, 1.0, 1.0, 1.0], 'MSR': [1.0, 1.0, 1.0, 1.0, 1.0], 'VT20': [1.0, 2.0, 4.0, 6.0, 8.0]}
+J4 identity err 1.35e-16 over 12678 events; cap events 0, B>0 in 0 -> ok
+report-only: {'n_calm': 3100, 'tau_matched': 0.1921, 'calm_T_VT20_pp': -2.0986, 'calm_T_MSV_pp': -0.2603, 'calm_T_MSR_pp': -0.5606, 'calm_T_ORACLE_pp': 1.2318, 'calm_T_MATCH_pp': -2.1747, 'sharpe_BH': 0.5291, 'sharpe_VT20': 0.6755, 'sharpe_MSV': 0.7287, 'sharpe_MSR': 0.6937, 'sharpe_ORACLE': 0.9266, 'sharpe_MATCH': 0.6823, 'fa_share_MSV': 1.0, 'alarm_share_MSV': 1.0, 'alarms_per_year_MSV': 0.05, 'avg_w_MSV': 0.7562, 'fa_share_MSR': 1.0, 'alarm_share_MSR': 1.0, 'alarms_per_year_MSR': 0.05, 'avg_w_MSR': 0.744, 'fa_share_VT20': 0.5507, 'alarm_share_VT20': 0.6614, 'alarms_per_year_VT20': 5.6513, 'avg_w_VT20': 0.7747}
+== predictive ranges: 1000 histories of 4766 days
+predictive: {"ranges": {"A1": {"p05": 1.0, "p50": 1.0, "p95": 1.0, "n": 1000}, "A2": {"p05": 1.0, "p50": 1.0, "p95": 1.0, "n": 1000}, "A3": {"p05": 0.05287452790600084, "p50": 0.05287452790600084, "p95": 0.05287452790600084, "n": 1000}, "A4": {"p05": 0.9739368261709843, "p50": 1.933305637809053, "p95": 3.103380655833764, "n": 1000}, "A5": {"p05": -0.048279323305283534, "p50": 0.04450864573056085, "p95": 0.14352502047449098, "n": 1000}}, "n_calm_median": 15.0, "cut_at_peak_mean": 1.0, "prob_g1_pass": 0.675, "prob_mean_dprime_pos": 0.999, "prob_A5_pos": 0.774, "n_days": 4766}
+predictions written to EXPERIMENT_V2_RESULTS.md; sha 1f578e74274f7ebe57113c2e6f9edb684075f0ff21341345a9b8a29548d5ee90
+stage A done in 197s
+
+Experiment v2 stage B  2026-12-16 15:18:14  predictions sha 1f578e74274f
+K3: {'n_calm': 13, 'n_all': 30, 'mean_T_VT20_pp': -2.7835350415198286, 'paper_T': -2.765272, 'paper_n': 14, 'same': False}
+K4: {'ok': True, 'diff': 0.0} K5: {'ok': True, 'max_err': 3.382710778154774e-17, 'n': 30}
+ 0 bp: dprime +1.906 pp p 0.0002 (12/13); delta vs VT20 +1.646 pp; dSharpe -0.0969 (p05 -0.2134)
+ 5 bp: dprime +1.782 pp p 0.0004 (12/13); delta vs VT20 +1.517 pp; dSharpe -0.1296 (p05 -0.2460)
+10 bp: dprime +1.659 pp p 0.0009 (11/13); delta vs VT20 +1.389 pp; dSharpe -0.1624 (p05 -0.2793)
+20 bp: dprime +1.413 pp p 0.0133 (10/13); delta vs VT20 +1.135 pp; dSharpe -0.2280 (p05 -0.3452)
+MSV {'avg_w': 0.7763, 'turnover_per_year': 14.3509, 'sharpe_0': 0.7622, 'sharpe_5': 0.7149, 'sharpe_10': 0.6676, 'sharpe_20': 0.573, 'mdd_0': -0.3322, 'mdd_5': -0.3373, 'mdd_10': -0.3424, 'mdd_20': -0.3524, 'cagr_0': 0.1254, 'cagr_5': 0.1174, 'cagr_10': 0.1094, 'cagr_20': 0.0936}
+VT20 {'avg_w': 0.9039, 'turnover_per_year': 2.319, 'sharpe_0': 0.8383, 'sharpe_5': 0.8316, 'sharpe_10': 0.8249, 'sharpe_20': 0.8115, 'mdd_0': -0.3241, 'mdd_5': -0.3264, 'mdd_10': -0.3287, 'mdd_20': -0.3333, 'cagr_0': 0.1546, 'cagr_5': 0.1533, 'cagr_10': 0.152, 'cagr_20': 0.1493}
+MSR {'avg_w': 0.8923, 'turnover_per_year': 3.7787, 'sharpe_0': 0.8561, 'sharpe_5': 0.8449, 'sharpe_10': 0.8337, 'sharpe_20': 0.8112, 'mdd_0': -0.336, 'mdd_5': -0.3395, 'mdd_10': -0.343, 'mdd_20': -0.3499, 'cagr_0': 0.1551, 'cagr_5': 0.1529, 'cagr_10': 0.1508, 'cagr_20': 0.1464}
+BH {'avg_w': 1.0, 'turnover_per_year': 0.0, 'sharpe_0': 0.7099, 'sharpe_5': 0.7099, 'sharpe_10': 0.7099, 'sharpe_20': 0.7099, 'mdd_0': -0.494, 'mdd_5': -0.494, 'mdd_10': -0.494, 'mdd_20': -0.494, 'cagr_0': 0.1593, 'cagr_5': 0.1593, 'cagr_10': 0.1593, 'cagr_20': 0.1593}
+MATCH {'avg_w': 0.7763, 'turnover_per_year': 4.07, 'sharpe_0': 0.8591, 'sharpe_5': 0.8446, 'sharpe_10': 0.8301, 'sharpe_20': 0.801, 'mdd_0': -0.2344, 'mdd_5': -0.2357, 'mdd_10': -0.2369, 'mdd_20': -0.2411, 'cagr_0': 0.1326, 'cagr_5': 0.1303, 'cagr_10': 0.128, 'cagr_20': 0.1234}
+G: {'G1': True, 'G2': False, 'G3': False, 'G4': False, 'pass_all': False} -> 改善了平靜起跌的損失，但全期風險調整後績效（或回撤）沒有勝過直接調低目標。
+A actual: {'A1': 1.0, 'A2': 1.0, 'A3': 0.0532, 'A4': 1.782, 'A5': -0.1296, 'cut_at_peak': 1.0}
+speed: {"MSV": {"exit_median": 1.0, "exit_mean": 1.0, "n_reentry": 13, "reentry_median": 60.0, "reentry_mean": 60.0, "alarm_share": 1.0, "alarms_per_year": 0.053243186139869, "false_alarm_share": 0.6518879932117098}, "VT20": {"exit_median": 9.0, "exit_mean": 8.538461538461538, "n_reentry": 13, "reentry_median": 44.0, "reentry_mean": 41.38461538461539, "alarm_share": 0.34502429748573843, "alarms_per_year": 3.088104796112402, "false_alarm_share": 0.30679730557256585}, "MSR": {"exit_median": 8.0, "exit_mean": 7.538461538461538, "n_reentry": 13, "reentry_median": 28.0, "reentry_mean": 33.15384615384615, "alarm_share": 0.2913585463765054, "alarms_per_year": 5.963236847665328, "false_alarm_share": 0.24328249818445896}, "MATCH": {"exit_median": 1.0, "exit_mean": 3.3076923076923075, "n_reentry": 13, "reentry_median": 60.0, "reentry_mean": 53.23076923076923, "alarm_share": 0.6558208324529896, "alarms_per_year": 3.9399957743503062, "false_alarm_share": 0.5364667747163695}}
+crisis {'start': '2008-09-01', 'end': '2009-03-09', 'days': 130, 'MSV_in': -0.2500032314850533, 'MSV_after': 0.22266383988549787, 'MSV_avg_w': 0.5618538394325002, 'MATCH_in': -0.18576533002787554, 'MATCH_after': 0.1524101916925762, 'MATCH_avg_w': 0.3387574473412399, 'VT20_in': -0.2583332146486007, 'VT20_after': 0.2232621558324812, 'VT20_avg_w': 0.4843140464455764, 'BH_in': -0.44070377818695405, 'BH_after': 0.413756220662437, 'BH_avg_w': 1.0}
+crisis {'start': '2010-04-23', 'end': '2010-07-02', 'days': 50, 'MSV_in': -0.11385966692679017, 'MSV_after': 0.10954263135906928, 'MSV_avg_w': 0.6162735078767245, 'MATCH_in': -0.10512795339201708, 'MATCH_after': 0.10146406498986904, 'MATCH_avg_w': 0.573509778450296, 'VT20_in': -0.13108832668350157, 'VT20_after': 0.14820208141555224, 'VT20_avg_w': 0.7446381575694316, 'BH_in': -0.1525707429954869, 'BH_after': 0.16518994983586488, 'BH_avg_w': 1.0}
+crisis {'start': '2011-07-22', 'end': '2011-10-03', 'days': 51, 'MSV_in': -0.10164231743787855, 'MSV_after': 0.03444838408254047, 'MSV_avg_w': 0.6110800709631217, 'MATCH_in': -0.10056133032474357, 'MATCH_after': 0.042737114554037614, 'MATCH_avg_w': 0.4786651599197093, 'VT20_in': -0.13758778454805975, 'VT20_after': 0.06032354760190084, 'VT20_avg_w': 0.6673142922169772, 'BH_in': -0.13146569420237753, 'BH_after': 0.09117615783952626, 'BH_avg_w': 1.0}
+crisis {'start': '2015-08-10', 'end': '2016-02-11', 'days': 129, 'MSV_in': -0.10434438318077721, 'MSV_after': 0.07267918350852454, 'MSV_avg_w': 0.674361102863212, 'MATCH_in': -0.10511840633061587, 'MATCH_after': 0.04859761962266207, 'MATCH_avg_w': 0.7010706251542516, 'VT20_in': -0.10952632668059559, 'VT20_after': 0.0777883125437917, 'VT20_avg_w': 0.8806435327775599, 'BH_in': -0.11993044022612986, 'BH_after': 0.09988696908439487, 'BH_avg_w': 1.0}
+crisis {'start': '2018-10-01', 'end': '2018-12-24', 'days': 59, 'MSV_in': -0.1519215124855906, 'MSV_after': 0.1571407444845787, 'MSV_avg_w': 0.598398188698717, 'MATCH_in': -0.14662126543235887, 'MATCH_after': 0.13236072418616152, 'MATCH_avg_w': 0.5530968507087705, 'VT20_in': -0.17382233242683265, 'VT20_after': 0.17341806407709282, 'VT20_avg_w': 0.7260038902450796, 'BH_in': -0.22541241075440188, 'BH_after': 0.2465848109371669, 'BH_avg_w': 1.0}
+crisis {'start': '2020-02-19', 'end': '2020-03-23', 'days': 24, 'MSV_in': -0.16347135799429635, 'MSV_after': 0.2194595250630691, 'MSV_avg_w': 0.5743091491371793, 'MATCH_in': -0.1246610989797825, 'MATCH_after': 0.11346837065102022, 'MATCH_avg_w': 0.445529227429933, 'VT20_in': -0.16414040299965604, 'VT20_after': 0.16444576967860325, 'VT20_avg_w': 0.5997695484372337, 'BH_in': -0.27225638897188353, 'BH_after': 0.42919144487112315, 'BH_avg_w': 1.0}
+crisis {'start': '2022-01-03', 'end': '2022-12-28', 'days': 249, 'MSV_in': -0.2550298537192148, 'MSV_after': 0.13948214113745383, 'MSV_avg_w': 0.6593962442083513, 'MATCH_in': -0.1828514704501436, 'MATCH_after': 0.1241460622464361, 'MATCH_avg_w': 0.4564749024973352, 'VT20_in': -0.26232417481288683, 'VT20_after': 0.17482153384191457, 'VT20_avg_w': 0.6535210682062775, 'BH_in': -0.34141807552891457, 'BH_after': 0.18891961838744975, 'BH_avg_w': 1.0}
+crisis {'start': '2025-02-19', 'end': '2025-04-08', 'days': 35, 'MSV_in': -0.1736301269437155, 'MSV_after': 0.21600665425976562, 'MSV_avg_w': 0.667289688598455, 'MATCH_in': -0.14846900115393624, 'MATCH_after': 0.1541460965796606, 'MATCH_avg_w': 0.6264191740165062, 'VT20_in': -0.19414023769244826, 'VT20_after': 0.2031595489966398, 'VT20_avg_w': 0.8342776733874131, 'BH_in': -0.22746828454190093, 'BH_after': 0.3282939325621612, 'BH_avg_w': 1.0}
+stage B done in 1s

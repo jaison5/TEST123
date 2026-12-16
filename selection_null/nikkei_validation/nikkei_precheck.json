@@ -1,0 +1,35 @@
+{
+ "file": "solve\\data\\fred_NIKKEI225.csv",
+ "rows": 20242,
+ "first": "1949-05-16",
+ "last": "2026-12-15",
+ "missing_close": 982,
+ "duplicate_dates": 0,
+ "nonpositive": 0,
+ "rows_used": 19260,
+ "max_calendar_gap_days": 11,
+ "gaps_over_7_days": 10,
+ "abs_logret_over_10pct": 11,
+ "max_abs_logret": 0.16135422105101327,
+ "zero_return_days": 93,
+ "longest_zero_run": 5,
+ "days_per_year_min": 241,
+ "days_per_year_median": 247,
+ "e1_event_counts": {
+  "1950-2026": {
+   "events": 110,
+   "calm": 62,
+   "high_vol": 48
+  },
+  "1950-1989": {
+   "events": 36,
+   "calm": 24,
+   "high_vol": 12
+  },
+  "1990-2026": {
+   "events": 74,
+   "calm": 38,
+   "high_vol": 36
+  }
+ }
+}
